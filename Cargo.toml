@@ -31,4 +31,4 @@ sha2 = "0.10"
 rmp = "=0.8.14"
 
 [build-dependencies]
-ureq = "2.12.1"
+ureq = { version = "2.12.1", features = ["native-certs"] }
